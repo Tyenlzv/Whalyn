@@ -1,0 +1,11 @@
+# 构建产物
+dist/
+releases/
+*.amr
+__pycache__/
+
+# 本地才有、不进仓库的原文件（见 README）
+libs/
+prebuilt/
+tools/
+src/_injected_*.js
